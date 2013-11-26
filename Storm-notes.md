@@ -4,4 +4,4 @@ Here are some resources for getting to grips with storm. These are the ones that
 * https://github.com/nathanmarz/storm/wiki/Understanding-the-parallelism-of-a-Storm-topology
 * https://github.com/nathanmarz/storm/wiki/Clojure-DSL
 
-Please feel free to add any blog posts, wiki pages, explicit information etc. that you find useful.
+There is a _lot_ of stuff over there on the storm wikis. This is really only the tip of the iceberg; storm is definitely a complex piece of machinery. So, please feel free to add any additional wiki pages, blog posts, explicit information etc. that you find useful.
