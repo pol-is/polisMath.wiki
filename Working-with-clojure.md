@@ -2,6 +2,8 @@ As mentioned in the README, [leiningen](https://github.com/technomancy/leiningen
 
 Feel free to add anything here that might be helpful.
 
+For help with specific text editors (that is, the best ones) see [[Clojure + Vim]].
+
 ## Profiles
 
 You can set up a global profile in `~/.lein/profiles.clj` that will make libraries accessible when you run `lein repl` and the like. Additionally, you can specify project specific profiles in a `project.clj` file within your clojure projects. Here is my global profile, for what it's worth:
