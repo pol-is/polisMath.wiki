@@ -2,7 +2,7 @@ As mentioned in the README, [leiningen](https://github.com/technomancy/leiningen
 
 Feel free to add anything here that might be helpful.
 
-For help with specific text editors (that is, the best ones) see [[Clojure + Vim]].
+For help with specific text editors (that is, the best ones) see [[Clojure & Vim]].
 
 ## Profiles
 
