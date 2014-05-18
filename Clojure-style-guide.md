@@ -10,5 +10,12 @@ It would be nice if we could agree on some things regarding coding style for Clo
 Silly stuff, but it makes things easier to look at...
 
 * 2 spaces indentation
+* If you have to split a s-exp between multiple lines:
+    * put no more than the function and the first arg on the the first line
+    * separate line for every other arg
+    * do not start a lambda on the first line (as second exp-elmt) unless you can finish it on that line
+* Prefer `fn` over `#(...)` if you are spanning multiple lines
+* Strike a compactness/(comment|gitability) balance, and slide on this as fits how often code is worked on
+    
 
 ## More to follow...
