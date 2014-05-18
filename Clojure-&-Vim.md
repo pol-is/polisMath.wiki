@@ -10,6 +10,21 @@ The following seem to work decently together:
 
 * [fireplace](https://github.com/tpope/vim-fireplace): Some REPL-ability, nice functionality for finding docs and so on.
 
+#### Some nice `.vimrc` tidbits...
+
+    vmap e :Eval<enter> "evaluates visual selection
+    map E Ve "select and evaluates the current line
+    map <leader>e :%Eval<enter> "evaluates entire file
+
+#### Basics...
+
+    `K` - Show docs for function under cursor
+    `[d` - Display source code for a function
+    `cpp` - evaluate current form
+    `cqq` - open up small repl window with current form
+    `cqc` - open up small, blank repl window
+
+
 More to follow...
 
 ## Tmux
