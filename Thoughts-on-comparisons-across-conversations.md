@@ -1,12 +1,13 @@
-
 Imagine you have a set of N participants and a series of M conversations in which most of those participants participated in the conversation.
 For any two conversations, we can compute a distance metric between the two conversations as follows:
 
 * Take PCA reductions for conversations A and B, proj_A and proj_B, respectfully
 * Consider the affine transformation of proj_B, such that the MSE (Mean Squared Error) between the number of participants in common is minimized; let proj_B' be the transformed projection
     * Affine transformations could be limited to translations, rotations, and scaling
-* Scale both projections, proj_A and proj_B' such that the variance in the 1st PC is some uniform value, such as 1
+* Scale both projections, $proj_A$ and $proj_B'$ such that the variance in the 1st PC is some uniform value, such as 1
 * Take the MSE between the resulting two projections, as described, as the distance between the two conversations
+
+$$e^i\theta=\cos\theta + i \sin\theta$$
 
 In effect, this distance metric measures the degree to which two conversations reflect the same distribution of opinions among the participants.
 For example, imagine conversations A and B each break up into two well separated opinion groups on two different issues.
