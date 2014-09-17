@@ -1,4 +1,5 @@
-Imagine you have a set of N participants and a series of M conversations in which most of those participants participated in the conversation.
+
+Imagine a set of N participants and a series of conversations in which most of those participants participated in each conversation.
 For any two conversations, we can compute a distance metric between the two conversations as follows:
 
 * Take PCA reductions for conversations A and B, proj_A and proj_B, respectfully
@@ -26,6 +27,15 @@ If it was found these values varied only insignificantly between conversation co
 Otherwise, the significance evaluation could be performed for each comparison separately.
 In this manner, one could determine statistically whether there was any similarity between two opinion groups.
 
+## Cluster analyses
+
+Given the clusterings from two analyses, we can also directly analyze clustering similarity.
+In particular, mutual information, and adjusted mutual information can be used to analyze the similarity of clusterings.
+Hueristics can also be used to determine specific correspondence between clusters in two clusterings.
+At a given clustering level, the two clusters sharing the most overlap can be identified as representing similar groups of people between the conversatios.
+For instance, it may be discovered that the pro-legalization and pro-bee individuals coreespond with one another.
+This can be used to determine more specifically not just whether or how much two issues are related, but also the details of that relationship.
+
 ## Looking at conversations together as a sort of meta scatterplot
 
 If we take the whole set of pairwise distances between conversations, we can obtain an MxM distance matrix.
@@ -34,9 +44,5 @@ Using this method, one could obtain a meta-level visualization of how a series o
 The visualization would entail a scatter plot of points, each representing a conversation.
 Conversations would be closer together if participants tend to cluster similarly within the two conversations.
 Conversations themselves could be clustered together based on this distance matrix, and these clusters could be shown overlaying the dots representing conversations.
-
-## Cluster analyses
-
-Associations between clusters in a single ...
 
 Pending reference from Erick
