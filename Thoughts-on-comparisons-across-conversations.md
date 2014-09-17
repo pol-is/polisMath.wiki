@@ -4,7 +4,7 @@ For any two conversations, we can compute a distance metric between the two conv
 * Take PCA reductions for conversations A and B, proj_A and proj_B, respectfully
 * Consider the affine transformation of proj_B, such that the MSE (Mean Squared Error) between the number of participants in common is minimized; let proj_B' be the transformed projection
     * Affine transformations could be limited to translations, rotations, and scaling
-* Scale both projections, \(proj_A\) and \(proj_B'\) such that the variance in the 1st PC is some uniform value, such as 1
+* Scale both projections, \\(proj_A\\) and \\(proj_B'\\) such that the variance in the 1st PC is some uniform value, such as 1
 * Take the MSE between the resulting two projections, as described, as the distance between the two conversations
 
 $$e^i\theta=\cos\theta + i \sin\theta$$
