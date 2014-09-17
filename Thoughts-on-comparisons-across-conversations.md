@@ -49,4 +49,3 @@ The visualization would entail a scatter plot of points, each representing a con
 Conversations would be closer together if participants tend to cluster similarly within the two conversations.
 Conversations themselves could be clustered together based on this distance matrix, and these clusters could be shown overlaying the dots representing conversations.
 
-Pending reference from Erick
