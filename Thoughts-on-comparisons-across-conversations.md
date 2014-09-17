@@ -8,6 +8,8 @@ For any two conversations, we can compute a distance metric between the two conv
 * Scale both projections, proj_A and proj_B' such that the variance in the 1st PC is some uniform value, such as 1
 * Take the MSE between the resulting two projections, as described, as the distance between the two conversations
 
+We will refer to this as the Distance Minimizing Affine Transformation (DMAT) value.
+
 In effect, this distance metric measures the degree to which two conversations reflect the same distribution of opinions among the participants.
 For example, imagine conversations A and B each break up into two well separated opinion groups on two different issues.
 Is there a clear association between groups in the two conversations?
@@ -31,14 +33,16 @@ In this manner, one could determine statistically whether there was any similari
 
 Given the clusterings from two analyses, we can also directly analyze clustering similarity.
 In particular, mutual information, and adjusted mutual information can be used to analyze the similarity of clusterings.
-Hueristics can also be used to determine specific correspondence between clusters in two clusterings.
-At a given clustering level, the two clusters sharing the most overlap can be identified as representing similar groups of people between the conversatios.
+These measures can also be used as an alternative to the DMAT measure.
+However, while this may have computation cost benefits, it might perform less well in identifying shared structure, as it's possible to construct conversations with highly congruent structure as measured by DMAT, that nonetheless cluster quite differently.
+
+Additionally, the details of relationships between two clusterings can be determined heuristically.
+At a given clustering level, the two clusters sharing the most overlap can similar groups of people between the conversations.
 For instance, it may be discovered that the pro-legalization and pro-bee individuals coreespond with one another.
-This can be used to determine more specifically not just whether or how much two issues are related, but also the details of that relationship.
 
 ## Looking at conversations together as a sort of meta scatterplot
 
-If we take the whole set of pairwise distances between conversations, we can obtain an MxM distance matrix.
+If we take the whole set of pairwise distances between conversations, as obtained by either the mutual information scores or DMAT, we can obtain an MxM distance matrix.
 Using [Multidimensional Scaling](http://en.wikipedia.org/wiki/Multidimensional_scaling) (MDS), one can obtain a M' <= M dimensional projection of the conversations, such that the distances in M are as well reflected as possible in the location of points in the projected space.
 Using this method, one could obtain a meta-level visualization of how a series of conversation topics relate to one another with respect to how participants tend to vote on them.
 The visualization would entail a scatter plot of points, each representing a conversation.
