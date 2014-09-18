@@ -1,4 +1,3 @@
-
 Users may wish to compare the correlation _between_ disparate issues as discussed in separate conversations among a common group of participants.
 Supposing conversations A and B each break up into two well separated opinion groups, we may wish to know:
 * Whether participants who tend to agree in one conversation tend to agree in the other conversation.
@@ -42,6 +41,7 @@ The basis of this would be an MxM distance matrix, using either the PCD or a mut
 (Note that this measure is not a distance metric, but rather a similarity measure, which must be transformed to obtain a distance metric).
 Using [Multidimensional Scaling](http://en.wikipedia.org/wiki/Multidimensional_scaling) (MDS), one can obtain a M' <= M dimensional projection of the conversations, such that the distances in M are as well reflected as possible in the location of points in the projected space.
 This has strong analogy to the methods of PCA used to analyze individual participants in a conversation.
+
 Using this method, one could obtain a meta-level visualization of how a series of conversation topics relate to one another with respect to how participants tend to vote on them.
 The visualization would entail a scatter plot of points, each representing a conversation.
 Conversations would be closer together if participants tend to vote and cluster similarly within the two conversations.
