@@ -10,7 +10,3 @@ For help with getting a text editor set up for working with Clojure see [[Clojur
 * **Lein exec** - lets you execute clojure files as though they were scripts. Without this, you have to actually set up a whole project, which is rather annoying if you are just messing around with things. The alternative is writing a -main function in some file/namespace within a project. Calling `lein run -m modulename` will let you run the main function of that module. With the lein exec plugin, you can just do `lein exec filename.clj`. It's a nice complement.
 
 * **Criterium** - Profiling is rather tricky in the JVM in general, and in clojure especially. Criterium helps you deal with some of these issues, and gives you more accurate profiling info than the time function(/macro?).
-
-* **lein-git-deps** - Really handy for pulling things in directly from a git repo
-
-* **trace** - Nice tool for debugging clojure code
