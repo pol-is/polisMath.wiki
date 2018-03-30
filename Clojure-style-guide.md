@@ -2,7 +2,8 @@ It would be nice if we could agree on some things regarding coding style for Clo
 
 ## Code style
 
-* Clojure Spec is good
+* Clojure Spec is good. Use it.
+* Always start simple/understandable, then deal with performance as needed.
 * If `m` is a hash map, use `(:key m)` instead of `(m :key)` wherever possible. The former will still work if `m` is re-implemented as a record, but not the latter. Also, the former will return `nil` if `m` is `nil`, whereas the latter would raise an exception.
 * Prefer maps over records unless they become preferable for some reason down the road (for performance for instance). Note that while still simple they don't have the same level of structural sharing, so unless you need the performance better to avoid.
 * Prefer `fn` over `#(...)` if the function/lambda definition will span multiple lines
